@@ -1,0 +1,28 @@
+autoinstall:
+  version: 1
+  interactive-sections:
+    - storage
+  locale: en_US.UTF-8
+  keyboard:
+    layout: us
+  timezone: Etc/UTC
+  source:
+    id: ubuntu-desktop-minimal
+  identity:
+    realname: myuser
+    username: myuser
+    hostname: my-server
+    password: 'PASSWORD_HASH_HERE'
+  ssh:
+    install-server: true
+    allow-pw: false
+    authorized-keys:
+      - 'PUBLIC_KEY_LINE_HERE'
+  storage:
+    layout:
+      name: direct
+  late-commands:
+    - sed -i 's/^GRUB_CMDLINE_LINUX_DEFAULT=.*/GRUB_CMDLINE_LINUX_DEFAULT="quiet splash nomodeset"/' /target/etc/default/grub
+    - curtin in-target -- update-grub
+    - sed -i 's/^ENABLED=.*/ENABLED=yes/' /target/etc/ufw/ufw.conf
+  shutdown: poweroff
