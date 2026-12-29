@@ -1,5 +1,8 @@
 # Reinstall Ubuntu on a home computer with less hands-on work
 
+**📖 Full guide on my homepage (Korean): [k9withpol.com](https://k9withpol.com/board/post/20261227143606-f08b33)**
+Your browser's translate function can turn it into English.
+
 **You do 14 small things. The installer screen needs only four clicks, and all of them are about the disk or the final restart.** Language, keyboard, user, password and time zone come from an answer file that you put on the USB beforehand.
 
 I am not a developer. I installed Ubuntu 26.04.1 LTS Desktop twice on the same old computer, an HP ProOne 600 G2 all-in-one. The first time I answered every screen and typed every command by hand, and it took all night. The second time I used an answer file. This guide is the second way. An AI assistant (Claude) helped me prepare it and write it.
